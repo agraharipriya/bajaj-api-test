@@ -19,7 +19,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -27,20 +27,20 @@
                             "raw": "{\n  \"firstName\": \"AACP\",\n  \"lastName\": \"XYZW\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC02 - Uppercase Names",
@@ -53,7 +53,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -61,20 +61,20 @@
                             "raw": "{\n  \"firstName\": \"JOHN\",\n  \"lastName\": \"DOE\",\n  \"phoneNumber\": \"9{{$timestamp}}\",\n  \"emailId\": \"user{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC03 - Phone Starting with 8",
@@ -87,7 +87,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -95,20 +95,20 @@
                             "raw": "{\n  \"firstName\": \"Test\",\n  \"lastName\": \"User\",\n  \"phoneNumber\": \"8876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 }
             ]
         },
@@ -126,7 +126,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -134,20 +134,20 @@
                             "raw": "{\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC09 - Missing lastName",
@@ -160,7 +160,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -168,20 +168,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC10 - Missing phoneNumber",
@@ -194,7 +194,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -202,20 +202,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC11 - Missing emailId",
@@ -228,7 +228,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -236,20 +236,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 }
             ]
         },
@@ -267,7 +267,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -275,20 +275,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"987654321\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC16 - Phone 11 Digits",
@@ -301,7 +301,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -309,20 +309,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"98765432101\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC18 - Phone Starts with 0",
@@ -335,7 +335,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -343,20 +343,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"0876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 }
             ]
         },
@@ -374,7 +374,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -382,20 +382,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"testgmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 },
                 {
                     "name": "TC23 - Email Missing Username",
@@ -408,7 +408,7 @@
                             },
                             {
                                 "key": "roll-number",
-                                "value": "1"
+                "value": "250840120137"
                             }
                         ],
                         "body": {
@@ -416,20 +416,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 }
             ]
         },
@@ -451,20 +451,20 @@
                             "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
                         },
                         "url": {
-                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "raw": "https://createtestuser.in/automation-campus/disabled/create/user",
                             "protocol": "https",
                             "host": [
-                                "createcustomer",
-                                "io",
-                                "automation-campus",
-                                "disabled"
+                                "createtestuser",
+                                "in"
                             ],
                             "path": [
-                                "create-user"
+                                "automation-campus",
+                                "disabled",
+                                "create",
+                                "user"
                             ]
                         }
-                    },
-                    "response": []
+                    }
                 }
             ]
         }
