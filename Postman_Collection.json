@@ -1,0 +1,472 @@
+{
+    "info": {
+        "name": "Bajaj Health API Tests",
+        "description": "API tests for Create User endpoint",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Valid Tests",
+            "item": [
+                {
+                    "name": "TC01 - Create Valid User",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"AACP\",\n  \"lastName\": \"XYZW\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC02 - Uppercase Names",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"JOHN\",\n  \"lastName\": \"DOE\",\n  \"phoneNumber\": \"9{{$timestamp}}\",\n  \"emailId\": \"user{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC03 - Phone Starting with 8",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Test\",\n  \"lastName\": \"User\",\n  \"phoneNumber\": \"8876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        },
+        {
+            "name": "Missing Fields",
+            "item": [
+                {
+                    "name": "TC08 - Missing firstName",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC09 - Missing lastName",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC10 - Missing phoneNumber",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC11 - Missing emailId",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        },
+        {
+            "name": "Invalid Phone Numbers",
+            "item": [
+                {
+                    "name": "TC15 - Phone 9 Digits",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"987654321\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC16 - Phone 11 Digits",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"98765432101\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC18 - Phone Starts with 0",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"0876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        },
+        {
+            "name": "Invalid Email Formats",
+            "item": [
+                {
+                    "name": "TC21 - Email Missing @",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"testgmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "TC23 - Email Missing Username",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            },
+                            {
+                                "key": "roll-number",
+                                "value": "1"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        },
+        {
+            "name": "Header Validation",
+            "item": [
+                {
+                    "name": "TC28 - Missing roll-number",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n  \"firstName\": \"Rahul\",\n  \"lastName\": \"Sharma\",\n  \"phoneNumber\": \"9876543210\",\n  \"emailId\": \"test{{$timestamp}}@gmail.com\"\n}"
+                        },
+                        "url": {
+                            "raw": "https://createcustomer.io.automation-campus.disabled/create-user",
+                            "protocol": "https",
+                            "host": [
+                                "createcustomer",
+                                "io",
+                                "automation-campus",
+                                "disabled"
+                            ],
+                            "path": [
+                                "create-user"
+                            ]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        }
+    ]
+}
